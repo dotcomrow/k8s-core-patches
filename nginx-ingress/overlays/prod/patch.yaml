@@ -30,6 +30,7 @@ metadata:
   annotations:
     argocd.argoproj.io/hook: PostSync
     argocd.argoproj.io/hook-delete-policy: BeforeHookCreation,HookSucceeded
+    platform.suncoast.systems/resource-patch-revision: "2026-09-13-cpu-request"
 spec:
   backoffLimit: 3
   ttlSecondsAfterFinished: 300
